@@ -57,12 +57,12 @@
     "category": "Market Analysis",
     "title": "7Vs Market Analysis",
     "desc": "Analisis market menggunakan 7Vs untuk memahami pasar dan tren industri.",
-    "src": "files/market_analysis/7vs.pdf"
+    "src": "files/market_analysis/7v.pdf"
   },
   {
     "category": "Market Analysis",
     "title": "Bussiness Model Canvas",
     "desc": "Diagram yang menggambarkan model bisnis dan strategi pemasaran.",
-    "src": "files/market_analysis/business_model_canvas.pdf"
+    "src": "files/market_analysis/bmc.jpg"
   }
 ]
